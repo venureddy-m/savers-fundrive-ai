@@ -27,6 +27,7 @@ Prerequisites: Git, [uv](https://docs.astral.sh/uv/), Node.js 22 LTS. No AWS acc
 | [apps/web/](apps/web/) | React 19 + TypeScript + Vite SPA |
 | [contracts/openapi/](contracts/openapi/) | API contract: the source of truth for backend and frontend |
 | [docs/](docs/) | Requirements, architecture, ADRs, standards, guides |
+| [docs/plan/](docs/plan/implementation-plan.md) | Approved implementation plan and roadmap (living document) |
 | [scripts/](scripts/) | PowerShell developer entry points |
 | [.claude/](.claude/) | Claude Code rules, skills and reviewer agent (see [CLAUDE.md](CLAUDE.md)) |
 

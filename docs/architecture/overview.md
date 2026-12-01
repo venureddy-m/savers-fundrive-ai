@@ -1,6 +1,8 @@
 # Architecture overview
 
-Status: target architecture. Currently implemented: the backend API skeleton and the web shell (local only). Decisions: see [ADRs](../adr/).
+Status: target architecture. Currently implemented: the backend API skeleton and the web shell (local only). Decisions: see [ADRs](../adr/). The full rationale, service-by-service considerations and roadmap are in the [implementation plan](../plan/implementation-plan.md).
+
+Diagrams are Mermaid. They render on GitHub and in VS Code with the Markdown preview.
 
 ## Context
 
