@@ -15,7 +15,7 @@
     "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "@stoplight/spectral-cli": "6.15.0",
-    "prettier": "3.5.3"
+    "@stoplight/spectral-cli": "6.17.1",
+    "prettier": "3.10.1"
   }
 }
