@@ -1,0 +1,21 @@
+{
+  "name": "savers-fundrive-ai",
+  "private": true,
+  "description": "Savers FUNDrive AI Platform - workspace root (web app, API contract tooling; infra added in Phase 5)",
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "lint:contract": "spectral lint contracts/openapi/fundrive-api.v1.yaml --ruleset contracts/.spectral.yaml --fail-severity warn",
+    "web:dev": "pnpm --filter web dev",
+    "web:check": "pnpm --filter web check",
+    "web:build": "pnpm --filter web build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@stoplight/spectral-cli": "6.15.0",
+    "prettier": "3.5.3"
+  }
+}

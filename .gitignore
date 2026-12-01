@@ -1,0 +1,47 @@
+# --- Secrets and local config (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/secrets/**
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# --- Node / web ---
+node_modules/
+.pnpm-store/
+apps/web/dist/
+apps/web/coverage/
+# Generated from contracts/openapi by `pnpm --filter web generate:api`
+apps/web/src/api/schema.d.ts
+playwright-report/
+test-results/
+
+# --- Infrastructure ---
+cdk.out/
+.cdk.staging/
+
+# --- AI evaluation outputs ---
+evals/reports/
+
+# --- Editors / OS ---
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Claude Code personal settings ---
+.claude/settings.local.json

@@ -1,0 +1,38 @@
+name: Bug report
+description: Something is not working as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not paste customer data, credentials or production identifiers into this issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Include the correlation ID from the error response if available.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options: [local, dev, test, uat, prod]
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Strategic Outreach, Vertical Marketing, Platform / auth, Infrastructure, Other]

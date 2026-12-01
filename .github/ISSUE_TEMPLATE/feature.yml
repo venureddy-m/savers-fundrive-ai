@@ -1,0 +1,33 @@
+name: Feature / change request
+description: New capability or change to existing behaviour
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Business problem
+      description: Who needs this and why.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable, testable outcomes.
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Requirement status
+      options:
+        - Confirmed by customer
+        - Prototype behaviour (needs confirmation)
+        - Recommendation
+        - Assumption
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes, risks, dependencies

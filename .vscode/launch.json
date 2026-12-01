@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Backend: local API server",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "devtools.local_server",
+      "args": ["--port", "8000"],
+      "cwd": "${workspaceFolder}/backend",
+      "env": { "FUNDRIVE_ENV": "local", "PYTHONPATH": "${workspaceFolder}/backend/src;${workspaceFolder}/backend" },
+      "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+      "justMyCode": true
+    },
+    {
+      "name": "Backend: pytest current file",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["${file}", "-v"],
+      "cwd": "${workspaceFolder}/backend",
+      "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+      "justMyCode": false
+    },
+    {
+      "name": "Web: Chrome against Vite (:5173)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/apps/web"
+    }
+  ]
+}

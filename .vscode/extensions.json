@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "anthropic.claude-code",
+    "charliermarsh.ruff",
+    "ms-python.python",
+    "ms-python.mypy-type-checker",
+    "ms-python.debugpy",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "vitest.explorer",
+    "stoplight.spectral",
+    "editorconfig.editorconfig",
+    "ms-vscode.powershell",
+    "amazonwebservices.aws-toolkit-vscode"
+  ]
+}

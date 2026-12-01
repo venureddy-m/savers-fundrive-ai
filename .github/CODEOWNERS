@@ -1,0 +1,10 @@
+# Replace @venureddy-m with enterprise-org teams once the repository moves
+# (e.g. @<org>/fundrive-maintainers). Later matches take precedence.
+*                                   @venureddy-m
+
+/backend/src/fundrive/generation/   @venureddy-m
+/contracts/                         @venureddy-m
+/infra/                             @venureddy-m
+/.github/                           @venureddy-m
+/.claude/                           @venureddy-m
+/docs/adr/                          @venureddy-m

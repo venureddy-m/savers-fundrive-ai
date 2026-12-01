@@ -1,0 +1,6 @@
+backend/
+pnpm-lock.yaml
+**/dist/
+**/coverage/
+cdk.out/
+apps/web/src/api/schema.d.ts
