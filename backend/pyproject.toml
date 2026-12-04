@@ -22,7 +22,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["hatchling>=1.27,<2"]
+requires = ["hatchling>=1.33.0,<2"]
 build-backend = "hatchling.build"
 
 # Only src/fundrive is packaged. devtools/ (local server, dev identity stub) is never shipped.
